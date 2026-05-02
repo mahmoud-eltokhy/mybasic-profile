@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>My Basic Profile</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #6fb1c7, #3a7ca5);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 0;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card {
+            background: #fff;
+            width: 700px;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            animation: fadeInUp 2s ease;
+            transition: all 1s ease;
+            margin-bottom: 30px;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .logo {
+            width: 300px;
+            height: 200px;
+            margin-bottom: 5px;
+            transition: transform 1s;
+        }
+
+        .logo:hover {
+            transform: scale(1.4);
+        }
+
+        h1 {
+            margin: 10px 0;
+            font-size: 35px;
+            color: #333;
+        }
+
+        h2 {
+            font-size: 25px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .divider {
+            width: 0;
+            height: 2px;
+            background: #3a7ca5;
+            margin: 20px auto;
+            transition: 1.5s;
+        }
+
+        .card:hover .divider {
+            width: 80%;
+        }
+
+        .info {
+            text-align: right;
+            margin: 12px 0;
+            font-size: 22px;
+            transition: 1s;
+        }
+
+        .info:hover {
+            transform: translateX(-25px);
+            color: #3a7ca5;
+        }
+
+        .info span {
+            font-weight: bold;
+            color: #3a7ca5;
+        }
+
+        .email {
+            color: #0077cc;
+            text-decoration: none;
+            position: relative;
+        }
+
+        .email::after {
+            content: "";
+            position: absolute;
+            right: 0;
+            bottom: -3px;
+            width: 0;
+            height: 2px;
+            background: #0077cc;
+            transition: 1s;
+        }
+
+        .email:hover::after {
+            width: 100%;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 25px;
+            font-weight: bold;
+            color: #222;
+            transition: 1s;
+        }
+
+        .footer:hover {
+            letter-spacing: 1px;
+            color: #3a7ca5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+
+        <img class="logo" src="logo.jpg" alt="Logo">
+
+        <h1>جامعة عين شمس</h1>
+        <h2>كلية تربية - تخصص تكنولوجيا التعليم الرقمي</h2>
+
+        <div class="divider"></div>
+
+        <div class="info"><span>المقرر : </span> تصميم المواقع</div>
+        <div class="info"><span>الدكتور : </span> محمد عنتر</div>
+
+        <div class="divider"></div>
+
+        <div class="info"><span>الاسم : </span> محمود الطوخي السيد ابوستيت</div>
+        <div class="info"><span>رقم الجلوس : </span> 2414183</div>
+        <div class="info">
+            <span>الإيميل الجامعي : </span> 
+            <a class="email" href="mailto:free_edu2414183@edu.asu.edu.eg">
+                free_edu2414183@edu.asu.edu.eg
+            </a>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="footer">
+            المستوى الثالث - الفصل الدراسي الثاني
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <h1>My Profile</h1>
+        <h2>IT Technical Support Specialist</h2>
+
+       
+ 
+        <div class="divider"></div>
+
+        <div class="info"><span>تاريخ الميلاد:</span> 1999</div>
+        <div class="info"><span>محل السكن:</span> Qalyubiyah - Egypt</div>
+        <div class="info"><span>رقم الهاتف:</span> 01098578475</div>
+
+        <div class="divider"></div>
+
+        <div class="info"><span>المهارات التقنية:</span></div>
+        <div class="info">Networking (DNS, DHCP, VLAN)</div>
+        <div class="info">Active Directory & Group Policy</div>
+        <div class="info">PC Troubleshooting</div>
+        <div class="info">Remote Support</div>
+
+        <div class="divider"></div>
+
+        <div class="info"><span>المهارات الشخصية:</span></div>
+        <div class="info">Communication</div>
+        <div class="info">Teamwork</div>
+        <div class="info">Problem Solving</div>
+        <div class="info">Self Learning</div>
+
+    </div>
+
+</body>
+</html>
